@@ -1,0 +1,12 @@
+# local envs
+.env
+.DS_Store
+
+# python artifacts
+__pycache__/
+*.pyc
+
+# output directories
+build/
+dist/
+AGENTS.md
